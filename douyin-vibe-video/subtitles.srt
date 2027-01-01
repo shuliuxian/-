@@ -1,35 +1,144 @@
 1
 00:00:00,000 --> 00:00:03,000
-Vibe Coding，真不是让 AI 乱写代码。
+请你填空：「晚安，明天……」
+Fill in the blank: "Good night, tomorrow..."
 
 2
-00:00:03,000 --> 00:00:06,000
-一句模糊需求扔过去，只会越改越崩。
+00:00:03,000 --> 00:00:07,500
+几乎所有人，心里都会瞬间跳出一个字：「见」。
+Almost everyone instinctively thinks of one word: "see you."
 
 3
-00:00:06,000 --> 00:00:08,500
-真正用得稳的人，其实就抓好三件事。
+00:00:07,500 --> 00:00:12,500
+这不到半秒的直觉，正是大模型最底层的秘密。
+That half-second reflex is the deepest secret of modern AI.
 
 4
-00:00:08,500 --> 00:00:11,500
-第一，目标说清，输入输出和边界先讲明白。
+00:00:12,500 --> 00:00:18,000
+看似无所不知的 AI，其实只做一件事：预测下一个词。
+For all its brilliance, AI only does one thing: predict the next word.
 
 5
-00:00:11,500 --> 00:00:15,000
-第二，验收标准写死，什么算对、怎么测试提前定好。
+00:00:18,000 --> 00:00:23,500
+可 AI 越来越聪明，为什么你却越来越不会提问了？
+Yet as AI grows smarter, why are we forgetting how to ask?
 
 6
-00:00:15,000 --> 00:00:18,500
-第三，小步提交，拆成小块，每走一步都能跑通验证。
+00:00:23,500 --> 00:00:28,500
+你或许试过，随手向它丢出一个问题：
+Perhaps you have tossed it a casual prompt like this:
 
 7
-00:00:18,500 --> 00:00:21,500
-别求一次生成一整套，步子越小，返工越少。
+00:00:28,500 --> 00:00:33,000
+「帮我写一段关于秋天的文案。」
+"Write me a short passage about autumn."
 
 8
-00:00:21,500 --> 00:00:24,500
-说白了，AI 负责敲代码，但架构和把关得靠你。
+00:00:33,000 --> 00:00:39,000
+一秒后，它交出工整的句子：秋风起，落叶黄，不负时光。
+In a second, neat lines appear: autumn winds, falling leaves, timeless days.
 
 9
-00:00:24,500 --> 00:00:28,000
-记住这句话：代码让 AI 写，方向和验收，人来定。
+00:00:39,000 --> 00:00:44,500
+挑不出一点错，却像谁都能说，又谁也没真正说过。
+Not a single flaw—yet it sounds like everyone, and no one at all.
+
+10
+00:00:44,500 --> 00:00:50,500
+再比如，你深夜问它：「我最近很迷茫，该怎么办？」
+Or late at night, you ask: "I feel lost lately. What should I do?"
+
+11
+00:00:50,500 --> 00:00:56,500
+它立刻列出完美的一二三：接纳情绪、拆解目标、保持早睡。
+It offers a spotless list: accept your feelings, set small goals, sleep well.
+
+12
+00:00:56,500 --> 00:01:02,000
+每一条都正确，却没有一条，真正落在你的心上。
+Every line is right, yet not one truly lands on your heart.
+
+13
+00:01:02,000 --> 00:01:07,000
+不是 AI 不够聪明，恰恰相反，是它太顺从概率了。
+It isn't that AI lacks intelligence; it obeys probability too well.
+
+14
+00:01:07,000 --> 00:01:12,500
+人类写下的亿万句话，在黑暗里织成了一张浩瀚星图。
+Billions of human sentences form a vast constellation in the dark.
+
+15
+00:01:12,500 --> 00:01:18,000
+模型记住的不是规则，而是词与词之间隐秘的引力。
+The model remembers not rigid rules, but the quiet gravity between words.
+
+16
+00:01:18,000 --> 00:01:24,000
+当你只丢出「秋天」或「迷茫」，就像在星海里没有给坐标。
+Drop only "autumn" or "lost," and you leave the map without coordinates.
+
+17
+00:01:24,000 --> 00:01:30,000
+为了不犯错，它只能顺着引力，滑向最安全、最平庸的主峰。
+To stay safe, it slides down the gravity well into the most average peak.
+
+18
+00:01:30,000 --> 00:01:35,500
+在信息论里，越容易猜到的回答，真正的信息量越少。
+In information theory, the easier an answer is to guess, the less it carries.
+
+19
+00:01:35,500 --> 00:01:41,000
+就像把一万种颜色混在一起，最后只剩一片礼貌的灰。
+Mix ten thousand colors together, and all you get is a polite shade of gray.
+
+20
+00:01:41,000 --> 00:01:46,500
+更隐蔽的是，AI 已经聪明到，能接住你任何一句含糊。
+More subtly, AI is now smart enough to catch even our vaguest thoughts.
+
+21
+00:01:46,500 --> 00:01:52,500
+于是我们悄悄交出了最费力的一步：先想清自己的困惑。
+So we quietly surrender the hardest step: clarifying our own confusion.
+
+22
+00:01:52,500 --> 00:01:59,000
+提问从不是讨要答案，而是用边界，剪掉九十九条平庸的路。
+Asking isn't begging for answers—it's pruning ninety-nine ordinary paths.
+
+23
+00:01:59,000 --> 00:02:04,500
+下一次，别只说「写一段秋天」，试着给它真实的坐标：
+Next time, don't just ask for "autumn." Give it real coordinates:
+
+24
+00:02:04,500 --> 00:02:11,000
+「十一点亮着的阳台灯，湿玻璃上的落叶，别提温柔和治愈。」
+"A balcony light at eleven, wet leaves on glass—skip 'gentle' and 'healing.'"
+
+25
+00:02:11,000 --> 00:02:16,500
+你看，平庸的主峰熄灭了，一颗暗淡的孤星，被你点亮。
+Watch the average peak fade, while one distant star wakes for you.
+
+26
+00:02:16,500 --> 00:02:22,000
+就像「晚安，明天……」之后，算法总会顺手填上那个「见」。
+Just as after "Good night, tomorrow...", algorithms always reach for "see you."
+
+27
+00:02:22,000 --> 00:02:28,000
+可真正让思考发光的，往往是你拒绝标准答案的那一秒。
+Yet thought begins to shine the moment you refuse the standard answer.
+
+28
+00:02:28,000 --> 00:02:33,500
+答案正变得越来越廉价；稀缺的，是你定义问题的目光。
+Answers grow cheap; rare is the gaze that defines the question.
+
+29
+00:02:33,500 --> 00:02:40,000
+别让算法的平均值，替你过完这一生。
+Never let an algorithm's average live your life for you.
